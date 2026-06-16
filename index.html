@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Stenen man Harlingen 3D geprint</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  color:white;
+
+  /* 🔵 bewegende blauwe achtergrond */
+  background: linear-gradient(-45deg, #0b1220, #1e3a8a, #0f172a, #0b1b33);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+header{
+  text-align:center;
+  padding:60px 20px;
+  background:linear-gradient(135deg,#1e3a8a,#0f172a);
+}
+
+header h1{
+  margin:0;
+  font-size:3rem;
+}
+
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:30px;
+}
+
+.product{
+  display:flex;
+  gap:20px;
+  background:#1e293b;
+  padding:20px;
+  border-radius:15px;
+  align-items:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.5);
+  transition:0.2s;
+}
+
+/* iets moderner gevoel */
+.product:hover{
+  transform:translateY(-3px);
+}
+
+.product img{
+  width:250px;
+  border-radius:10px;
+  object-fit:cover;
+}
+
+.info h2{
+  margin:0;
+}
+
+.info p{
+  color:#cbd5e1;
+}
+
+.price{
+  font-size:1.5rem;
+  color:#38bdf8;
+  font-weight:bold;
+  margin-top:10px;
+}
+
+/* BUTTON */
+button{
+  margin-top:15px;
+  padding:12px;
+  width:100%;
+  border:none;
+  border-radius:8px;
+  background:#25D366;
+  color:white;
+  cursor:pointer;
+  font-size:1rem;
+  font-weight:bold;
+}
+
+button:hover{
+  background:#1ebe5d;
+}
+
+/* MOBILE */
+@media(max-width:700px){
+  .product{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .product img{
+    width:100%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🪨 Stenen man Harlingen 3D geprint</h1>
+</header>
+
+<div class="container">
+
+  <div class="product">
+
+    <img src="https://i.imgur.com/qhkyhVL.jpeg" alt="Stenen man Harlingen 3D geprint">
+
+    <div class="info">
+      <h2>Stenen man Harlingen 3D geprint</h2>
+
+      <p>Uniek 3D-geprint souvenirtje voor in huis</p>
+      <p>📦 Gratis verzending in Harlingen</p>
+
+      <div class="price">€4,95</div>
+
+      <button onclick="window.open('https://wa.me/31635656906?text=Hallo%20ik%20wil%20de%20Stenen%20man%20kopen','_blank')">
+        Bestellen via WhatsApp
+      </button>
+
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
